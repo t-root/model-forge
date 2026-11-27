@@ -1,0 +1,2454 @@
+{
+  "positive": [
+    {
+      "file": "data\\raw\\co_bung_tay\\wikimedia_snapping_fingers.ogv",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Snapping_fingers.ogv",
+      "category": "wikimedia_closeup_snap",
+      "size_bytes": 236616
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\wikimedia_alt_finger_snap.ogv",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Alt_Finger_Snap.ogv",
+      "category": "wikimedia_closeup_snap",
+      "size_bytes": 1424910
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\wikimedia_finger_snap.ogv",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Finger_snap.ogv",
+      "category": "wikimedia_closeup_snap",
+      "size_bytes": 115404
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\wikimedia_impact_frame.gif",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Finger_snapping_impact_frame.gif",
+      "category": "wikimedia_closeup_snap",
+      "size_bytes": 800804
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__48TvXvcGWAc_000068_000078.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 253037
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__eQIrP_EDLrg_000060_000070.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 283904
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping___28SzzAkuLc_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 161269
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__0Xt8zQ_UPq8_000026_000036.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 376364
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__YS2jG-g0Qs8_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 248033
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__m7_lBKonHk0_000008_000018.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 225080
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__y_Lx89NQP2k_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 255003
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__ngpJpfdGjDA_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 262915
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__f0EAjMQX69U_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 86672
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__rcx-wEhViiA_000040_000050.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 818895
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__jCGIX6lzAj8_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 262881
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__RudqvdVN77k_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 498615
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__a_pcw2esy3Y_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 433427
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__dk73X721tEg_000018_000028.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 1008692
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__U2ZjWdCen14_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 92969
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__0hR6cYHJGyU_000043_000053.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 912228
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__KSjL0WCJQ-8_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 60437
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__c6MU_yg8270_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 2472992
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__j6qYhS2W1fM_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 100437
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__H_fQOpbZlBM_000111_000121.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 401576
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__QUxn66EnWPg_000111_000121.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 661433
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__38oL12ynnl4_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 430222
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__UfcADma_gwY_000008_000018.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 351570
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__bAPAjukUaI0_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 254748
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__V07yGoO7ftQ_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 132602
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__DAzCpeWn9DE_000161_000171.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 673513
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__otKxJ0vXO6E_000059_000069.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 344834
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__8XysUNy0gLE_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 549980
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__7Ty0gSafj_E_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 123534
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__i-MlHUUx_j0_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 131599
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__XlyFsVzcfnY_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 250118
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__IQDO5k6hTGw_000017_000027.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 385953
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__LeHNiNfzjU0_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 108842
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping___K1z6t0d-qg_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 228979
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__--Kr1PZaPDI_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 227412
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__Sxff8xw1LeQ_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 97521
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__gc5b9GiUf7w_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 1331086
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__UY9HKmdXMvQ_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 615136
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__EKGXups4Jj4_000011_000021.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 3859612
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__5UzfRYHqyZg_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 171610
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__IA5-9sYPMVY_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 317981
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__WIyenGcTsLw_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 213257
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__jxwVHzRc2z8_000024_000034.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 324445
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__SDz4WqXRGmw_000074_000084.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 330373
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__rbV9HM_-ano_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 838099
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__TzyCR4kXs3Y_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 1931187
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__MD8zerP5oRw_000054_000064.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 161746
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__XMDjRJsjF44_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 291453
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__RKFWIglcLCQ_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 1769654
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_val_finger_snapping__9vmb7OBcGCA_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/finger%20snapping.tar.gz",
+      "category": "k600_val_finger_snapping",
+      "size_bytes": 1325106
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__dOsAJnikA3k_000027_000037.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 432851
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__oVvZ8ASNMDw_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 65824
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__B0X7sXqmLrQ_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 4426437
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__caVTCq94XHU_000029_000039.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 561232
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__2MwMryPcZpk_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2118000
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__E1B1SGo_5tU_000035_000045.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 975114
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__K2LAQ6-KW2o_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1528666
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__8tkrRjjDRaY_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 291515
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__1ay9ZJOgsUI_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 111591
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__i6nlwnNKhv4_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 503299
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__I_C47kuiiV4_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1112020
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__4mCa_lCBRgY_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 99978
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__U8C9ChS41oE_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 563391
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__VewpPDTwASY_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 107788
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__4wrXFJjWRY4_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 283450
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__d6vjItaSKoM_000103_000113.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2613338
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__7eue8vrzaPU_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 104150
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__NEH9CokaYg4_000118_000128.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2103956
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__Uc6lVWx1DP8_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 364285
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__wDqsegbhGaY_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 555752
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__DGaH1A7CJVQ_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 125743
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__q9sFjJzr3Vg_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1158118
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__A14G7QUN630_000014_000024.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 630184
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__C9epPcDi5Nc_000078_000088.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 874595
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__zIxqPW9RETA_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1335073
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__Y2H6Ex88klk_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1000960
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__s4T6yT6p1ok_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1708469
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__0L9fHaW_YU4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 3836048
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__qwXlsKWUUEk_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 571848
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__4MgtPWxvgaw_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 213842
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping___28SzzAkuLc_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 161269
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__1VWcQAbzrik_000009_000019.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1020228
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__75_6HeyziGI_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 354239
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__g_RtVxEgk40_000108_000118.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 477337
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__ZjJH21NzniE_000036_000046.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 233919
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__ozcnlqSITNM_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 333472
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__6atB5fz1egM_000034_000044.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 254586
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__1nB1lQJIKHA_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 189506
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__SUj4Um1tTH0_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 920267
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__HreVAAUa93U_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 252281
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__benDCue1VWI_000049_000059.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1798583
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__icD9AtSzvZ0_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 95602
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__3JlGuzR_N88_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 349586
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__e8XUdEDsRDc_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 108407
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__O4tdNYvYDRE_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 47082
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__HuKl9YWEbzU_000030_000040.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 686502
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__J8k5JYS4_80_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1293309
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__3zwBAXOVWwE_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 904334
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__38skY4jJSao_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 139706
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__GOV2-qQtMwE_000050_000060.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 440500
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__4oKlTWo4PE8_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 737164
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__Ggl4AuwFJgg_000107_000117.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 693910
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__SF9Gqti0xmQ_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 121265
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__D1nCCh6Wm44_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 698934
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__ckev-paegsE_000024_000034.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 204167
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__JwFM8EpXwT0_000010_000020.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 176441
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__W2kVN-7ZIFc_000030_000040.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2795372
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__RPxcR-scquo_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 292075
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__-5Yu6iQQW8g_000023_000033.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1107581
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__jDUMA27hQXc_000044_000054.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 806026
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__hZlYpRJndHY_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 417008
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__YRHZ0tWuXlQ_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 103830
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__wvQMZnToTYE_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 3151728
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__QhxrL3beJY4_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 50214
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__oQq9WEo5XI8_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 4679903
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__JcHQd9disp4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 106176
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__FB7tcTA6X9Y_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 171432
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__sAQt3fTYxwA_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 183885
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__R8Ea_vIFVVI_000028_000038.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 592569
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__TEH-XuIFUlg_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 517075
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__8uRK4IMPiNg_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2585338
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__6FObXnA_7RU_000010_000020.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 606106
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__LQSK7BGQTbs_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 202978
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__seie1eu23jM_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 476650
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__nWXj6tDqucE_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1003434
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__IudHd7d-NmU_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 124501
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__2vyK0ONsPi4_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1004816
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__0Pnkj4bz1Yo_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 596246
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__DEEiZMXHwtY_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 46096
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__FEBBHzxOaxM_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 58252
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__rS3SAgtmRxQ_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 614156
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__iyCKaMqhkGQ_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 181915
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__WbcA5d1M8ok_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 290947
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__YDpn-FGgRZ4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 545328
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__6CVWF5_P8x0_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 357229
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__AT6r-pFSW3E_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 482975
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__4pMUUSA51VU_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 121014
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__1HfIZQ0OYV0_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 44045
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__5H3ujtQDO9k_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 376640
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__IGdrYrTPGB4_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2915143
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__FPeYNOp-MFI_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 270930
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__IocVcoicrTM_000064_000074.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 379853
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__KASax7YxhcA_000207_000217.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 445335
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__ui-jC1IV_0o_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 64638
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__sWPk4uGSvtE_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 574039
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__c9aqZZFLWHI_000020_000030.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 697757
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__prZquQALlIw_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 101974
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__4H7TGLvXpt8_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1981947
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__60SJhVhAq9M_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 692583
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__GyZz11oxylE_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 133603
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__I5RRiUw9My0_000140_000150.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 997660
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__JNgUUDSjZEs_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 724170
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__PPzgxamyjEM_000036_000046.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1297553
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__fcKNqSvCifI_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 727729
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__33Eis4MLXtc_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 413822
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__NtpgQAIinvI_000197_000207.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 273241
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__5FqpEMVvtkI_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 497289
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__O94WA_UKKc8_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 123247
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__3gv7KYaVDCs_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 419511
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__kSwudcEZ1Kc_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 223817
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__JWswFQ0M8cQ_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 152087
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__cz2Tl0VeX3A_000020_000030.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1569724
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__3xJpAmxmCqE_000081_000091.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 374968
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__AZIDw6PoohM_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 659594
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__qi5JKglKk-g_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 237141
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__sZKONqTyOmc_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 63360
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__QfKRX3qK-mE_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1517457
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__LAo3xh1byWI_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 448292
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__noufqYxkQ1M_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 141717
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__wdKUblbWzYc_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2521881
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__iGObOpkt2gM_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 1125177
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__x61mpaA-Ghw_000058_000068.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 821882
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__OKbO0619UJo_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 161028
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__P3BbevN9an4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2307237
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__sw7-9ymPsLQ_000054_000064.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2872646
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__tuHZjaV-LUM_000018_000028.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 371035
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__yUtw0TKRlnM_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 107487
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__ZBm5IU_MoHQ_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 321333
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__bmF59WyH1pc_000017_000027.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 213047
+    },
+    {
+      "file": "data\\raw\\co_bung_tay\\k600_train_finger_snapping__Z4UfyGapjRo_000242_000252.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/train/finger%20snapping.tar.gz",
+      "category": "k600_train_finger_snapping",
+      "size_bytes": 2449916
+    }
+  ],
+  "negative": [
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__Z1WLfpOiqpI_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 721678
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__4A-hQHF5wFc_000047_000057.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 543338
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__lz0_CYRI0NA_000009_000019.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 292024
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__2qxlxhL8wIg_000207_000217.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 457467
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__31ZPexcrubA_000153_000163.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 804681
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__khfdMw-GF4A_000063_000073.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 747244
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__u9D2x4iJkt8_000078_000088.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 553170
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__GTiGQtH8bdI_000086_000096.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 389224
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__jWO5BtnG258_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 411980
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__FTBqGeVgqfw_000045_000055.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 1167405
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__DIuKeLcDMXQ_000059_000069.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 3077925
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__NvFsxVwrXwg_000216_000226.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 2395562
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__hx6vi97aPoM_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 341475
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__g-IWAClazJ4_002751_002761.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 802483
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__sBzc2pqtZpc_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 796620
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__ZHgOBJ6dhnM_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 1326719
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__j1sfnaz8074_000041_000051.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 354939
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__KUM2lljP4eQ_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 433204
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__voRn4DLitrg_000018_000028.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 458585
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__wdYx2gwIVFU_000033_000043.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 2199810
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__KCnKKWdSZng_000067_000077.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 284524
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__qnsuLYL9nyY_000073_000083.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 224437
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__gxAPGH1IOj0_000104_000114.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 2392629
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__FQ2uRXScxTo_000034_000044.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 327432
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__IaT8BeiueBw_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 361001
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__bawXc8t8Zrw_000014_000024.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 772734
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__HpnuCO7skxc_000107_000117.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 538812
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_sign_language_interpreting__Rwp8ZwomEOw_000080_000090.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/sign%20language%20interpreting.tar.gz",
+      "category": "k600_val_sign_language_interpreting",
+      "size_bytes": 635593
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__b2Z1JCnVMPY_000081_000091.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 1080960
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__-02UO1KSdZ0_000025_000035.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 2825007
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__zbaSZTqEdk0_000103_000113.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 365697
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__cIU8HIL3CYE_000026_000036.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 756234
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__CeXrmZQtVvw_000038_000048.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 1019407
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__tRxMkvj7oUE_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 876134
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__OHwY7EgHoJ0_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 178381
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__arzYLusIKPw_000020_000030.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 1170951
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__kh1ySxqeAMY_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 811218
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__cs_mtFRB4go_000066_000076.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 792325
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__sFrRHqQ9AIw_000022_000032.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 575134
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__ZXGwn5JmrYk_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 450841
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__TieMSG8LQGI_000025_000035.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 683451
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money___aq-P77x7yQ_000082_000092.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 374729
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__4zXeb_y15us_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 249242
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__l4HlABwUf9k_000086_000096.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 1909254
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__OYAX6sDtvSY_000015_000025.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 807082
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__D7R6eFwMd4Y_000041_000051.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 453250
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__QV0CqB8sArQ_000018_000028.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 1072567
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__cZ2zOxHTZcE_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 567026
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__bxDEkZybtjs_000078_000088.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 3812363
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__-l6URVYWCYk_000015_000025.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 2086819
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__NbBdggsh7cI_000073_000083.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 624842
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__2ys586BbdCs_000416_000426.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 738363
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__4eEgCU1Mb68_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 227872
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__EKBlXFQCP9s_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 438481
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__pIvOLnkpfg8_000161_000171.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 437513
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_counting_money__e8j_TrcqFHM_000081_000091.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/counting%20money.tar.gz",
+      "category": "k600_val_counting_money",
+      "size_bytes": 371216
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__qf3SlXQkJQU_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 210092
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__Vzh0xAuoxmQ_000006_000016.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 565829
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__nDIR0nbvZ1c_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 240844
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__9o6fmSzJE4Y_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 219308
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__f50yi2Ye__Y_000022_000032.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 174664
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__PRtzWbylJzU_000077_000087.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 1905121
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__GoAeHfrgS8U_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 353583
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__VttlCNZSCRU_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 536938
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__70ggIt0nxEM_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 554212
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__5S_gtKR9APE_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 3767825
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__oiKXyQp5i78_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 1010211
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers___B8Gq9CyUVo_000064_000074.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 334505
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__5Z_RYdjvUos_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 271134
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__nBumP8ZVPh4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 683414
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__qgL6tb9GlZU_000028_000038.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 1910338
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__ljAaZjYQVLQ_000010_000020.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 411400
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__urnpoxkMjDs_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 874890
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__FD67qHbKh2c_000031_000041.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 309385
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__7nT3N2DIP1w_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 1619119
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__1KkOGpPAN-Q_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 3864527
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__1VWcQAbzrik_000006_000016.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 1049227
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__ptOh2ApWNDM_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 386747
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__MB-56Ata2dA_000034_000044.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 342957
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__V5wu_4ieZkY_000010_000020.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 871866
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__K1KVEPHiM8Y_000110_000120.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 718576
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__Qx2setC34PA_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 1462966
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__Yie7jxCuc_o_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 573210
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_twiddling_fingers__Y_X7dHh1NHQ_000010_000020.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/twiddling%20fingers.tar.gz",
+      "category": "k600_val_twiddling_fingers",
+      "size_bytes": 386083
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__uVSD8QqE7t4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 1117792
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__yO7QIeSfHXY_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 637174
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__fwTZ_ddCgLk_000008_000018.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 3078998
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__AQSUX0pzHNc_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 168434
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__5TnQw86bGIU_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 127801
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__gJDvRj-tQgs_000020_000030.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 672223
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__hi5UJHrD7X4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 188799
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__sIvEoZTCUWo_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 471550
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__JggdUB2NGf4_000011_000021.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 2099298
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__EpFqP1P2mJE_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 1486063
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__IdTOCjTiLq4_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 951718
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__17cQGXgnOOg_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 195708
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__X2GIvUPNrh0_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 222618
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__dXWKL7LXjuw_000032_000042.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 350532
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__BDgPUK4Rc3E_000045_000055.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 643801
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__58C57mH2THc_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 398277
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__ZGF0nu_C39U_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 790703
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__LjBfC6b30QY_000032_000042.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 525238
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__goPZqn1jXSI_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 1003464
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__ANwBkIDS_6I_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 351849
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__6oYhrgVfS3k_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 2721041
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__IFknBVdzkxw_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 2491884
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__mxc3CJjrYTI_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 279230
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__fHnuLwAwKGQ_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 995492
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__P-q_ul34uSA_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 361717
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__RpqxCVvRjaI_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 8147021
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__nwGcwk7FdIM_000014_000024.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 339958
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_waving_hand__GlYDGyioCbk_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/waving%20hand.tar.gz",
+      "category": "k600_val_waving_hand",
+      "size_bytes": 1079279
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__RfX9FAfLGvk_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 790774
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__4Px7UHxwM50_000075_000085.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1732503
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__Ya2bHGVEAvw_000116_000126.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1547034
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__Fzy4ESz1FBw_000179_000189.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 828396
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__TNfHFFLbYCM_000047_000057.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 362218
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__FGx5C0ld4ZQ_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 321530
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__QP3DGk8L1JU_000119_000129.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 2223714
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers___bIxNYfYDZU_000080_000090.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 485490
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__q9BgZg7BL-s_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 368189
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__wxRMVEHYLFA_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 3706264
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__vvZ60Z9OafY_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 449996
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__A4JP5GTOf4k_000124_000134.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 550556
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers___vlP33TzJD0_000021_000031.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 382909
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers___-5g0IDBneA_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 2081859
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__74H-IDKdNwo_000181_000191.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1675117
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__EIxsMNQpvjo_000012_000022.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 793158
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__k3dyxOWp0C4_000011_000021.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1961304
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__v8Q56xZ85YU_000038_000048.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 390546
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__wE435cTeAYg_000102_000112.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 558990
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__xcH1VEHF-c4_000033_000043.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 4509317
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__NbqZy7cyzHY_000036_000046.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1881035
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__lmVeLgeEqBM_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1790435
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__wggJVY3gpBc_000055_000065.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1985532
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__ZmCHFmjnRes_000242_000252.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 326396
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__y0ngj4vhEkw_000023_000033.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1706840
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__eap32WOJcAU_000108_000118.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 515212
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__bt5eZ8OpWao_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 681099
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_drumming_fingers__pqDJHqZvnsE_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/drumming%20fingers.tar.gz",
+      "category": "k600_val_drumming_fingers",
+      "size_bytes": 1041904
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__oiaw1mobx64_000022_000032.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 638912
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__vpCp4Jqd3R0_000004_000014.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 1069094
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__rplWbYG0hg8_000023_000033.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 3594917
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__u60ZxMpEViA_000008_000018.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 579090
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__DOB2YxYmjrk_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 370947
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__C8_OReDn5OY_000009_000019.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 601552
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__6MJChLP7u98_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 429592
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__P7DWpfyNvmU_000041_000051.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 1125138
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__jgrg1Yy61OA_000055_000065.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 381210
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__XhwjI_GCOz4_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 951391
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__FFuKCW4pZNs_000006_000016.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 1162469
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__X9776c-kqjo_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 2282891
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__mrcmiD8SHtg_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 963147
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__IGvnwy5Upi8_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 594053
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__AV5bPnbuR20_000019_000029.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 619280
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__3jZK5w1kNMA_000006_000016.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 524476
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__Q5V3VCdTkBc_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 413013
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__jgCCYjjYfeg_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 831574
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__e2M9ro22feI_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 780232
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__D4FcED5cf-U_000018_000028.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 457252
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__JgXVLPag-RY_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 449688
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__A9nmEEEhQhM_000017_000027.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 245928
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__35_IiB3_nVw_000017_000027.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 503316
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__R4b7swlxPZE_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 3515605
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__7V4IR8RsblE_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 504249
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__rUE3MTA0oPk_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 3127129
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__5KdKOxhQ7-A_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 392799
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_clapping__0t2PgxoNbOY_000035_000045.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/clapping.tar.gz",
+      "category": "k600_val_clapping",
+      "size_bytes": 305675
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__L1qu2otKSOo_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 442562
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__XDSW9Rx9uG0_000003_000013.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 2441804
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__TjW5qGWrU20_000008_000018.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 912314
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__R2PvURMwrfU_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 579106
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__Kxbdg32t6bU_000001_000011.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 2809101
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__5qqV2ZnH_4I_000030_000040.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 733771
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__Ctb2JzvhUXk_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 1608487
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__eyglSiAKP-4_000120_000130.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 1985335
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__i2QB90R48RU_000205_000215.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 787865
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__m0vizteNQNg_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 2350035
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__YZ_LOhFDK-Q_000020_000030.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 594046
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__YGlJvdrR66Q_000006_000016.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 2873813
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__R9ZTuRgogBo_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 810806
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__qPF9r-0izww_000045_000055.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 2648837
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__wdki2CCOTkM_000020_000030.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 2724716
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__kLxL6GtzOBY_000053_000063.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 514886
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__JkpqHERuVK4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 259409
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__YGDz-q50jFQ_000030_000040.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 3040798
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__CJ3BEg7eidk_000042_000052.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 1708671
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__d6aiC_AKFa8_000009_000019.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 758198
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__XndRt_rxB7A_000030_000040.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 341940
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__pv2Aiv6VfC0_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 1058529
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__qPUMI_z6YBw_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 543468
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__7Gqobt8GHSE_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 442704
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__wDJHjaOTXkE_000010_000020.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 851639
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__B8P3VwwkFW8_000008_000018.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 745947
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__eebzy9OEqT8_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 412759
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_rock_scissors_paper__JLJpo2Z7_As_000002_000012.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/rock%20scissors%20paper.tar.gz",
+      "category": "k600_val_rock_scissors_paper",
+      "size_bytes": 3308101
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__dcQi8OEONDk_000067_000077.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 2445998
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__2K8udRzBO2o_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 325438
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__I8BciC7qBdQ_000056_000066.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 986015
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__uOStZZDItjs_000011_000021.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 2216529
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__DxjlrtCjn0o_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 431039
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__q3sYCLFx-U0_000115_000125.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 615376
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__pheoy8AUzd8_000032_000042.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 504427
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__TFgTyYxUqA8_000018_000028.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 417226
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__o3P0UXJMiVk_000041_000051.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 435795
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__Gel7v-Ic9E8_000007_000017.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 1076651
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__47CDrZwcWDY_000131_000141.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 507166
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__zLgif3nW2Vs_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 630884
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__p5ngdRi7MOY_000016_000026.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 2765387
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__BATL_Nh8SZ4_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 1994302
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__NaH29Mlormk_000018_000028.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 2993910
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__JcnQ-U_YLPI_000006_000016.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 822385
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__YmMa7n_YQC8_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 2939854
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__z5laLiRo89U_000006_000016.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 349912
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__ALHJS8V0m0o_000009_000019.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 782360
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__D3Z2h6pgKCA_000013_000023.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 865950
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__W7pzGqT1U10_000016_000026.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 2763958
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__kCZcGfDYckY_000075_000085.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 557635
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__A4_TxdJi8-k_000072_000082.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 2195411
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__57-C73ZwnqA_000000_000010.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 405447
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__df5XDnVD3f0_000024_000034.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 338179
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__qAjFGR-pVnE_000111_000121.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 3402593
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__xeo8sB6qIgg_000014_000024.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 723281
+    },
+    {
+      "file": "data\\raw\\khong_bung_tay\\k600_val_cracking_knuckles__mNvg6cfDAR4_000005_000015.mp4",
+      "source": "https://s3.amazonaws.com/kinetics/600/val/cracking%20knuckles.tar.gz",
+      "category": "k600_val_cracking_knuckles",
+      "size_bytes": 262975
+    }
+  ]
+}

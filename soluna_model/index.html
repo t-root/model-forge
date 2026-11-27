@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Soluna</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #fff; font: 14px system-ui, sans-serif; }
+  video, canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+  video { object-fit: cover; }
+  canvas { pointer-events: none; }
+  #hud { position: fixed; top: env(safe-area-inset-top, 8px); left: 8px; padding: 4px 8px; border-radius: 6px; background: rgba(0,0,0,.55); font-family: ui-monospace, monospace; }
+  #msg { position: fixed; left: 0; right: 0; bottom: env(safe-area-inset-bottom, 12px); padding: 10px 14px; text-align: center; background: rgba(0,0,0,.55); }
+  #start { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); padding: 16px 28px; border: 0; border-radius: 12px; background: #5b7cff; color: #fff; font: 700 18px system-ui; }
+</style>
+</head>
+<body>
+<video id="video" playsinline muted autoplay></video>
+<canvas id="overlay"></canvas>
+<div id="hud">-- FPS</div>
+<div id="msg">Bấm "Bật camera" để bắt đầu</div>
+<button id="start">Bật camera</button>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.all.min.js"></script>
+<script>
+(() => {
+  'use strict';
+
+  // ---- Cấu hình ----------------------------------------------------------
+  const params = new URLSearchParams(location.search);
+  const CFG = {
+    model: 'model/soluna-model.onnx',
+    size: Number(params.get('size')) || 320,   // phải trùng imgsz lúc export ONNX
+    classes: ['moon', 'sun'],                 // thứ tự lớp trong data.yaml
+    conf: Number(params.get('conf')) || 0.35,
+    providers: params.get('ep') ? [params.get('ep')] : ['webgpu', 'webgl', 'wasm'],   // nhanh -> chậm; tự lùi nếu backend lỗi
+  };
+  const COLORS = { sun: '#ffd84d', moon: '#80bfff' };
+
+  const $ = id => document.getElementById(id);
+  const video = $('video'), overlay = $('overlay'), hud = $('hud'), msg = $('msg'), startBtn = $('start');
+  const octx = overlay.getContext('2d');
+
+  // ---- Tiền xử lý: letterbox -> CHW float32 (dùng lại bộ đệm, không cấp phát mỗi khung) ----
+  const S = CFG.size, N = S * S;
+  const prep = document.createElement('canvas');
+  prep.width = prep.height = S;
+  const pctx = prep.getContext('2d', { willReadFrequently: true });
+  const input = new Float32Array(3 * N);
+  let tensor = null;
+  const lb = { scale: 1, padX: 0, padY: 0 };
+
+  function preprocess() {
+    const vw = video.videoWidth, vh = video.videoHeight;
+    lb.scale = Math.min(S / vw, S / vh);
+    const nw = vw * lb.scale, nh = vh * lb.scale;
+    lb.padX = (S - nw) / 2;
+    lb.padY = (S - nh) / 2;
+    pctx.fillStyle = '#727272';
+    pctx.fillRect(0, 0, S, S);
+    pctx.drawImage(video, lb.padX, lb.padY, nw, nh);
+    const d = pctx.getImageData(0, 0, S, S).data;
+    const k = 1 / 255, N2 = 2 * N;
+    for (let i = 0, j = 0; i < N; i++, j += 4) {
+      input[i] = d[j] * k;
+      input[N + i] = d[j + 1] * k;
+      input[N2 + i] = d[j + 2] * k;
+    }
+  }
+
+  // ---- Giải mã đầu ra YOLOv8/YOLO11: [1, 4+nc, anchors] (hoặc đã chuyển vị) ----
+  // Mặt Trời / Mặt Trăng chỉ có 1 vật mỗi lớp nên lấy khung điểm cao nhất, không cần NMS.
+  function decode(out) {
+    const nc = CFG.classes.length, ch = 4 + nc;
+    const [, a, b] = out.dims;
+    const chFirst = a === ch;
+    const n = chFirst ? b : a;
+    const data = out.data;
+    const at = chFirst ? (i, c) => data[c * n + i] : (i, c) => data[i * ch + c];
+
+    const best = CFG.classes.map(() => ({ score: 0, i: -1 }));
+    for (let i = 0; i < n; i++) {
+      for (let c = 0; c < nc; c++) {
+        const s = at(i, 4 + c);
+        if (s > best[c].score) { best[c].score = s; best[c].i = i; }
+      }
+    }
+    const found = [];
+    best.forEach((p, c) => {
+      if (p.score < CFG.conf) return;
+      const cx = at(p.i, 0), cy = at(p.i, 1), w = at(p.i, 2), h = at(p.i, 3);
+      found.push({
+        cls: CFG.classes[c],
+        score: p.score,
+        // về toạ độ pixel của video gốc
+        x: (cx - lb.padX) / lb.scale,
+        y: (cy - lb.padY) / lb.scale,
+        w: w / lb.scale,
+        h: h / lb.scale,
+      });
+    });
+    return found;
+  }
+
+  // ---- Vẽ: khung nào thấy Mặt Trăng thì vẽ ngay tại vị trí đó, không làm mượt/animation ----
+  // Chỉ bám Mặt Trăng (bỏ qua Mặt Trời). Khung không thấy -> không vẽ gì.
+  function draw(found) {
+    // chỉ đổi kích thước canvas khi cần (gán width/height mỗi khung rất tốn)
+    if (overlay.width !== innerWidth || overlay.height !== innerHeight) {
+      overlay.width = innerWidth; overlay.height = innerHeight;
+    }
+    const W = overlay.width, H = overlay.height;
+    octx.clearRect(0, 0, W, H);
+    const vw = video.videoWidth, vh = video.videoHeight;
+    if (!vw) return;
+    const k = Math.max(W / vw, H / vh);   // video dùng object-fit: cover
+    const ox = (W - vw * k) / 2, oy = (H - vh * k) / 2;
+    octx.lineWidth = 3;
+    octx.font = '700 16px system-ui';
+    for (const t of found) {
+      const x = ox + (t.x - t.w / 2) * k, y = oy + (t.y - t.h / 2) * k;
+      octx.strokeStyle = octx.fillStyle = COLORS.moon;
+      octx.strokeRect(x, y, t.w * k, t.h * k);
+      octx.fillText(`Mặt Trăng ${(t.score * 100) | 0}%`, x + 4, Math.max(18, y - 6));
+    }
+  }
+
+  // ---- Khởi tạo model: thử WebGPU -> WebGL -> WASM -----------------------
+  let session = null, backend = '', inName = '', outName = '';
+
+  let failedBackends = [];
+
+  async function loadModel() {
+    msg.textContent = 'Đang tải model…';
+    const res = await fetch(CFG.model, { cache: 'no-cache' });   // hỏi lại server, không đổi thì dùng bản đã lưu
+    if (!res.ok) throw new Error('NO_MODEL');
+    const bytes = new Uint8Array(await res.arrayBuffer());
+
+    tensor = new ort.Tensor('float32', input, [1, 3, S, S]);
+    // thử backend đã chạy tốt lần trước trước tiên (vào thẳng, khỏi thử lại backend lỗi), rồi tới các backend còn lại
+    const last = localStorage.getItem('soluna.ep');
+    const order = !params.get('ep') && last && CFG.providers.includes(last)
+      ? [last, ...CFG.providers.filter(ep => ep !== last)] : CFG.providers;
+    const failed = [];
+    let next = null, nextIn = '', nextBackend = '';
+    for (const ep of order) {
+      let sess = null;
+      try {
+        sess = await ort.InferenceSession.create(bytes, { executionProviders: [ep], graphOptimizationLevel: 'all' });
+        nextIn = sess.inputNames[0];
+        msg.textContent = `Đang khởi động model (${ep})…`;
+        for (let i = 0; i < 3; i++) await sess.run({ [nextIn]: tensor });   // chạy thử: lỗi kernel của backend lộ ra ở đây
+        next = sess; nextBackend = ep;
+        break;
+      } catch (e) {
+        failed.push(`${ep}: ${(e.message || e).toString().slice(0, 80)}`);
+        try { await sess?.release?.(); } catch (_) {}
+      }
+    }
+    if (!next) throw new Error(failed.join(' | ') || 'Không tạo được phiên ONNX');
+    session = next; backend = nextBackend; inName = nextIn; outName = next.outputNames[0];
+    failedBackends = failed;
+    localStorage.setItem('soluna.ep', backend);
+  }
+
+  // ---- Camera ------------------------------------------------------------
+  async function startCamera() {
+    if (!navigator.mediaDevices?.getUserMedia) throw new Error('NO_HTTPS');
+    const stream = await navigator.mediaDevices.getUserMedia({
+      video: { facingMode: { ideal: 'environment' }, width: { ideal: 640 }, height: { ideal: 480 }, frameRate: { ideal: 60 } },
+      audio: false,
+    });
+    video.srcObject = stream;
+    await video.play();
+  }
+
+  const nextFrame = () => new Promise(resolve =>
+    'requestVideoFrameCallback' in video ? video.requestVideoFrameCallback(() => resolve()) : requestAnimationFrame(() => resolve()));
+
+  // ---- Vòng lặp chính: mỗi khung video suy luận 1 lần --------------------
+  async function loop() {
+    let frames = 0, inferMs = 0, windowStart = performance.now(), lastMsg = '';
+    for (;;) {
+      await nextFrame();
+      if (!video.videoWidth) continue;
+
+      const t0 = performance.now();
+      preprocess();
+      let out;
+      try {
+        out = (await session.run({ [inName]: tensor }))[outName];
+      } catch (e) {
+        msg.textContent = `Lỗi suy luận (${backend}): ${(e.message || e).toString().slice(0, 90)}`;
+        await new Promise(r => setTimeout(r, 500));
+        continue;
+      }
+      const moon = decode(out).filter(f => f.cls === 'moon');
+      draw(moon);
+      const t1 = performance.now();
+
+      frames++;
+      inferMs += t1 - t0;
+      if (t1 - windowStart >= 1000) {
+        hud.textContent = `${frames} FPS · ${(inferMs / frames).toFixed(0)} ms · ${backend} · ${S}px${failedBackends.length ? ' · ' + failedBackends.length + ' backend lỗi' : ''}`;
+        frames = 0; inferMs = 0; windowStart = t1;
+      }
+      const text = moon.length ? 'Thấy: Mặt Trăng' : 'Hướng camera lên Mặt Trăng';
+      if (text !== lastMsg) { msg.textContent = text; lastMsg = text; }
+    }
+  }
+
+  startBtn.addEventListener('click', async () => {
+    startBtn.style.display = 'none';
+    try {
+      await startCamera();
+      await loadModel();
+      loop();
+    } catch (e) {
+      const text = {
+        NO_MODEL: 'Chưa có model/weights/soluna-model.onnx — đặt file model ONNX vào model/weights/ (xem README.md).',
+        NO_HTTPS: 'Camera cần HTTPS. Mở bằng https://… và cài chứng chỉ (xem README.md).',
+      }[e.message] || `Lỗi: ${e.message || e.name}`;
+      msg.textContent = text;
+      startBtn.style.display = '';
+      startBtn.textContent = 'Thử lại';
+    }
+  });
+})();
+</script>
+</body>
+</html>

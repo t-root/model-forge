@@ -1,0 +1,4 @@
+
+# Cache lớn, có thể tạo lại
+finger_snap_model/data/processed/video_windows_cache.joblib
+finger_snap_model/data/processed/video_tracks.joblib
